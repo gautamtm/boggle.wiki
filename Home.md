@@ -6,10 +6,10 @@ SmartyPants converts ASCII punctuation characters into "smart" typographic punct
 ``````
 | Property      |  Value |	Remarks |
 |---------:|-------------:|--------------:|
-| SiteUrl|  http://localhost:59999| This is base hosted url of the CMS |
-| CDNUrl |    http://localhost:59592| This is base url for cdn  |
-| PFSSiteUrl | http://localhost:59440| This is base url for PFS   |
-|PublicHomeArticleRootPath|C:\\HomeArticleFiles|This is root folder path for the article images |
+| SiteUrl|  http://localhost:59999 | This is base hosted url of the CMS |
+| CDNUrl |    http://localhost:59592 | This is base url for cdn  |
+| PFSSiteUrl | http://localhost:59440 | This is base url for PFS   |
+|PublicHomeArticleRootPath|C:\\HomeArticleFiles | This is root folder path for the article images |
 |PublicDocumentPath | /Files | Under this folder, files are placed that are publicly available |
 |fileBasePath| wwwroot/Templates | |
 |wbsTemplateFile | WorkBreakDownStructureTemplate.csv ||
