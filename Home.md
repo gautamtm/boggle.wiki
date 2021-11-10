@@ -31,7 +31,6 @@ App setting property detail
 ````
 
  App setting with section
-```
 
 ``````
 | Section | Property | Value | Remarks |
