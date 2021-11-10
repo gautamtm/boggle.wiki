@@ -25,3 +25,15 @@ App setting property detail
 | ContractNodeURL | https://dashboard.northwindgrp.com/project/info/ |
 | resourceVersion| 0.0.1 |
 ````
+
+# App setting with section
+
+````
+
+```````
+| Section | Property | Value | Remarks
+|---------:|-------------:|--------------:| -----------:|
+| Logging | Default | Debug |  |
+|| System | Information ||
+|| Microsoft | Information ||
+`````
