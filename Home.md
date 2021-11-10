@@ -1,6 +1,6 @@
 # AppSetting Property
 
-SmartyPants converts ASCII punctuation characters into "smart" typographic punctuation HTML entities. For example:
+App setting property detail
 ```
 
 ``````
