@@ -9,12 +9,12 @@ SmartyPants converts ASCII punctuation characters into "smart" typographic punct
 | SiteUrl|  http://localhost:59999| This is base hosted url of the CMS |
 | CDNUrl |    http://localhost:59592| This is base url for cdn  |
 | PFSSiteUrl | http://localhost:59440| This is base url for PFS   |
-|PublicHomeArticleRootPath|C:\\HomeArticleFiles|This is root folder path for the article images
-|PublicDocumentPath | /Files | Under this folder, files are placed that are publicly available
-|fileBasePath| wwwroot/Templates | 
-|wbsTemplateFile | WorkBreakDownStructureTemplate.csv |
-| employeeBillingRatesTemplate | EmployeeBillingRatesTemplate.csv |
-| subContractorBillingRatesTemplate | SubcontractorLaborBillingRatesTemplate.csv |
+|PublicHomeArticleRootPath|C:\\HomeArticleFiles|This is root folder path for the article images |
+|PublicDocumentPath | /Files | Under this folder, files are placed that are publicly available |
+|fileBasePath| wwwroot/Templates | |
+|wbsTemplateFile | WorkBreakDownStructureTemplate.csv ||
+| employeeBillingRatesTemplate | EmployeeBillingRatesTemplate.csv ||
+| subContractorBillingRatesTemplate | SubcontractorLaborBillingRatesTemplate.csv ||
 | IsCheckedDuplicateContractNumber | false |
 | FileUploadWaitMessage | File Upload is in progress. This may take several minutes depending on file size. Please wait..  |
 | DisallowedExtensions | .html, .exe, .bat, .asp, .aspx, .sql |
