@@ -4,8 +4,8 @@ SmartyPants converts ASCII punctuation characters into "smart" typographic punct
 ```
 
 ``````
-| Property      |  Value |	Remarks
-|-------------:|-------------:|--------------:|
+| Property      |  Value |	Remarks |
+|---------:|-------------:|--------------:|
 | SiteUrl|  http://localhost:59999| This is base hosted url of the CMS |
 | CDNUrl |    http://localhost:59592| This is base url for cdn  |
 | PFSSiteUrl | http://localhost:59440| This is base url for PFS   |
