@@ -39,48 +39,48 @@ App setting property detail
 || System | Information ||
 || Microsoft | Information ||
 | Okta ||||
-|| IssuerUrl | https://dev-833901.okta.com/oauth2/default ||
-|| BaseUrl | https://dev-833901.okta.com ||
-|| ClientId | 0oaawhslkJg8FZuiN4x6|  |
-|| ClientSecret | tB2mc3VcaEwGaBoMurpf0vIimA1M9QOR2x6sF6dM ||
-|| SignoutUrl | http://localhost:59999/LogoutComplete ||
+|| IssuerUrl | https://dev-833901.okta.com/oauth2/default | Url of the okta |
+|| BaseUrl | https://dev-833901.okta.com | Base URL of okta |
+|| ClientId | 0oaawhslkJg8FZuiN4x6| Token key provided by okta |
+|| ClientSecret | tB2mc3VcaEwGaBoMurpf0vIimA1M9QOR2x6sF6dM | Secrect key provided by okta |
+|| SignoutUrl | http://localhost:59999/LogoutComplete | signout url |
 | RevenueRecognitionTrigger ||||
-|| FirmFixedAwardAmount | 250000 ||
-|| CostPlusAwardAmount | 500000 ||
-|| TimeAndMaterials | 150000000 ||
-| LBYDProjectValue | fundedAmount | 250000 ||
-| WBSFundedAmountForPC | fundedAmount | 250000 ||
-| ContractType | ContractTypeWithOptions | 8(a) ||
+|| FirmFixedAwardAmount | 250000 | Threshold amount for Firm fixed type |
+|| CostPlusAwardAmount | 500000 | Threshold amount for cost plus type |
+|| TimeAndMaterials | 150000000 | Threshold amount for time and material type|
+| LBYDProjectValue | fundedAmount | 250000 | Threshold funded amount for lbyd project |
+| WBSFundedAmountForPC | fundedAmount | 250000 | Threshold funded amount for PC in wbs |
+| ContractType | ContractTypeWithOptions | 8(a) | To display option for set aside |
 | ContractRepresentatives ||||
-|| ProjectManager | PROJECT-MANAGER ||
-|| ContracRepresentative | CONTRACT-REPRESENTATIVE ||
-|| AccountRepresentative | ACCOUNT-REPRESENTATIVE ||
+|| ProjectManager | PROJECT-MANAGER | key for project manager |
+|| ContracRepresentative | CONTRACT-REPRESENTATIVE | key for contract representative |
+|| AccountRepresentative | ACCOUNT-REPRESENTATIVE | key for account representative |
 | AdministrativeContract ||||
-|| Office | DOE-EMCBC ||
-|| Address | 550 Main Street, Room  7-010, Cincinnati, OH 452020 ||
-|| Phone | 513-236-8438 ||
-|| PointOfContact | Adam Recto ||
+|| Office | DOE-EMCBC | office for contract brief |
+|| Address | 550 Main Street, Room  7-010, Cincinnati, OH 452020 | address for contract brief | 
+|| Phone | 513-236-8438 | phone number contact brief |
+|| PointOfContact | Adam Recto | contact representative for contract brief|
 | Application | secret | *dRQIeG?f-y=0P)-Q/Ba;wsHUw&9dGQQR.F:%qqx97m*M0/`'9DQ%O1;$W[0k<* ||
-| ConnectionStrings ||||
-|| ESSConnectionString |  ||
-|| PFSConnectionString |  ||
-| LDAPConnection ||||
-|| LDAPServer | LDAP://if-dc3.nwindenv.com/ ||
-|| LDAPDomainController | DC=nwindenv,DC=com ||
-|| LDAPUsername |  ||
-|| LDAPPassword |  ||
-| EmailService ||||
-|| fromMailAddress | emailadd@gmail.com ||
-|| smtpServer | smtp.office365.com ||
-|| smtpPortNumber | 587 ||
-|| username |  ||
-|| password | password ||
-|| enableSSL | true ||
-|| mode | Auto/Off/Dev ||
-|| devEmailAddress | email addresses ||
+| ConnectionStrings ||| Connection string setup for CMS and PFS|
+|| ESSConnectionString |  | connectionstring for CMS|
+|| PFSConnectionString |  | Connectionstring for PFS|
+| LDAPConnection ||| LDAP setup configuration|
+|| LDAPServer | LDAP://if-dc3.nwindenv.com/ | LDAP server|
+|| LDAPDomainController | DC=nwindenv,DC=com | LDAP domain controller|
+|| LDAPUsername |  | Valid username for connection|
+|| LDAPPassword |  | Valid password for connection|
+| EmailService ||| Setup for email |
+|| fromMailAddress | emailadd@gmail.com | Email address of |
+|| smtpServer | smtp.office365.com | SMTP Server name |
+|| smtpPortNumber | 587 | port number of the server |
+|| username |  | username to be used for server connection|
+|| password | password | password of the specified username|
+|| enableSSL | true | to enable SSL |
+|| mode | Auto/Off/Dev | Mode for email notification |
+|| devEmailAddress | email addresses | Email address of dev for testing|
 | Costpoint ||||
-|| BaseUrl | https://nwg-cp-integrator-development.azurewebsites.net/api ||
-|| Token | G9ash34nsasdfhnf42315sf9n345z98ddfvnkfa8hr ||
-|| WbsParentDigit | 6 ||
-|| LeftPad | 0 ||
+|| BaseUrl | https://nwg-cp-integrator-development.azurewebsites.net/api | base URL of the endpoint|
+|| Token | G9ash34nsasdfhnf42315sf9n345z98ddfvnkfa8hr | token key to be passed while calling endpoint|
+|| WbsParentDigit | 6 | length of the parent wbs code |
+|| LeftPad | 0 | left padding digit |
 ````
