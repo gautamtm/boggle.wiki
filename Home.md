@@ -35,9 +35,9 @@ App setting with section
 ``````
 | Section | Property | Value | Remarks |
 |---------|-------------|--------------| -----------|
-| Logging | Default | Debug |  |
-|| System | Information ||
-|| Microsoft | Information ||
+| Logging | Default | Debug | Default value for log |
+|| System | Information | For logging |
+|| Microsoft | Information | For logging |
 | Okta ||||
 || IssuerUrl | https://dev-833901.okta.com/oauth2/default | Url of the okta |
 || BaseUrl | https://dev-833901.okta.com | Base URL of okta |
