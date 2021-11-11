@@ -34,7 +34,7 @@ App setting property detail
 
 ``````
 | Section | Property | Value | Remarks |
-|---------:|-------------:|--------------:| -----------:|
+|---------|-------------|--------------| -----------|
 | Logging | Default | Debug |  |
 || System | Information ||
 || Microsoft | Information ||
