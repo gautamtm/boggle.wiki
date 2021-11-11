@@ -1,6 +1,6 @@
 # AppSetting Property
 
-App setting property detail
+### App setting property detail
 ```
 
 ``````
@@ -21,16 +21,16 @@ App setting property detail
 | IsCheckedDuplicateContractNumber | false | To enable/disable checking duplicate contract number|
 | FileUploadWaitMessage | File Upload is in progress. This may take several minutes depending on file size. Please wait..  | Message on file upload |
 | DisallowedExtensions | .html, .exe, .bat, .asp, .aspx, .sql | To restrict extension of upload file |
-| BasePathForPnet | http://localhost/pnet |
+| BasePathForPnet | http://localhost/pnet | Base URL for Pnet|
 | hash | *dRQIeG?f-y=0P)-Q/Ba;wsHUw&9dGQQR.F:%qqx97m*M0/`'9DQ%O1;$W[0k<* | this is used to hash winauth
-| WindowsAuthUrl | http://localhost:51367 |
+| WindowsAuthUrl | http://localhost:51367 | Url fow windows authentication |
 | WindowsAuthWait | 2000 | Timeout for windows authentication |
-| ContractNodeURL | https://dashboard.northwindgrp.com/project/info/ |
+| ContractNodeURL | https://dashboard.northwindgrp.com/project/info/ | Base URL for contract node |
 | resourceVersion| 0.0.1 | To maintain version of the js file |
 | thumbnail | "width": "50", "height": "50" | Size of thumbnail| For the image size of thumbnail |
 ````
 
- App setting with section
+ ### App setting with section
 
 ``````
 | Section | Property | Value | Remarks |
