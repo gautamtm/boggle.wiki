@@ -5,7 +5,7 @@ App setting property detail
 
 ``````
 | Property      |  Value |	Remarks |
-|---------:|-------------:|--------------:|
+|---------|-------------|--------------|
 | SiteUrl|  http://localhost:59999 | Base hosted url of the CMS |
 | CDNUrl |    http://localhost:59592 | Base url for cdn  |
 | PFSSiteUrl | http://localhost:59440 | Base url for PFS   |
