@@ -9,7 +9,7 @@ App setting property detail
 | SiteUrl|  http://localhost:59999 | Hosted base url of the CMS |
 | CDNUrl |    http://localhost:59592 | Base url for cdn  |
 | PFSSiteUrl | http://localhost:59440 | Base url for PFS   |
-| CORSUrls | ["http://localhost:59999","http://localhost:59440","http://localhost:59592"] | Base URL array for CORS|
+| CORSUrls | ["http://localhost:59999", "http://localhost:59440", "http://localhost:59592"] | Base URL array for CORS|
 | DocumentRoot | C:\\DocumentRoot | Root path for contract file storage|
 |PublicHomeArticleRootPath|C:\\HomeArticleFiles | This is root folder path for the article images |
 |PublicDocumentPath | /Files | Under this folder, files are placed that are publicly available |
