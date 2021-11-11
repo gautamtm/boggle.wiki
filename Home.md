@@ -6,14 +6,14 @@ App setting property detail
 ``````
 | Property      |  Value |	Remarks |
 |---------|-------------|--------------|
-| SiteUrl|  http://localhost:59999 | Base hosted url of the CMS |
+| SiteUrl|  http://localhost:59999 | Hosted base url of the CMS |
 | CDNUrl |    http://localhost:59592 | Base url for cdn  |
 | PFSSiteUrl | http://localhost:59440 | Base url for PFS   |
 | CORSUrls | ["http://localhost:59999","http://localhost:59440","http://localhost:59592"] | Base URL array for CORS|
 | DocumentRoot | C:\\DocumentRoot | Root path for contract file storage|
 |PublicHomeArticleRootPath|C:\\HomeArticleFiles | This is root folder path for the article images |
 |PublicDocumentPath | /Files | Under this folder, files are placed that are publicly available |
-| EnableOkta | false | To enable/disble okta login|
+| EnableOkta | false | To enable/disable okta login|
 |fileBasePath| wwwroot/Templates | Path for templates like workbreaddown structure |
 |wbsTemplateFile | WorkBreakDownStructureTemplate.csv | Template file of work break down structure |
 | employeeBillingRatesTemplate | EmployeeBillingRatesTemplate.csv | Template file of employee billing rates|
