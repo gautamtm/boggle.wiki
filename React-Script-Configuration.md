@@ -9,7 +9,7 @@
 
 | Section               | Property | Value | Remarks |
 |----------------|-----------------|------------------|------------|
-| exports | || |
+| exports | || Configuration for compilation with webpack |
 || mode          | production           | Type of mode i.e developmet/production |
 | entry | compiledScript | "./Scripts/index.tsx" | Root index file of react |
 || northwind | "./wwwroot/scss/custom/northwind.scss" | Sass file location |
