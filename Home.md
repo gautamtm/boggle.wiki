@@ -52,14 +52,14 @@
 | WBSFundedAmountForPC | fundedAmount | 250000 | Threshold funded amount for PC in wbs |
 | ContractType | ContractTypeWithOptions | 8(a) | To display option for set aside |
 | ContractRepresentatives ||||
-|| ProjectManager | PROJECT-MANAGER | key for project manager |
-|| ContracRepresentative | CONTRACT-REPRESENTATIVE | key for contract representative |
-|| AccountRepresentative | ACCOUNT-REPRESENTATIVE | key for account representative |
+|| ProjectManager | PROJECT-MANAGER | Key for project manager |
+|| ContracRepresentative | CONTRACT-REPRESENTATIVE | Key for contract representative |
+|| AccountRepresentative | ACCOUNT-REPRESENTATIVE | Key for account representative |
 | AdministrativeContract ||||
-|| Office | DOE-EMCBC | office for contract brief |
-|| Address | 550 Main Street, Room  7-010, Cincinnati, OH 452020 | address for contract brief | 
-|| Phone | 513-236-8438 | phone number contact brief |
-|| PointOfContact | Adam Recto | contact representative for contract brief|
+|| Office | DOE-EMCBC | Office for DCCA contract brief page |
+|| Address | 550 Main Street, Room  7-010, Cincinnati, OH 452020 | Address for DCCA contract brief page | 
+|| Phone | 513-236-8438 | Phone number for DCCA contract brief page |
+|| PointOfContact | Adam Recto | Contact representative for DCCA contract brief page|
 | Application | secret | *dRQIeG?f-y=0P)-Q/Ba;wsHUw&9dGQQR.F:%qqx97m*M0/`'9DQ%O1;$W[0k<* ||
 | ConnectionStrings ||| Connection string setup for CMS and PFS|
 || ESSConnectionString |  | connectionstring for CMS|
@@ -70,17 +70,17 @@
 || LDAPUsername |  | Valid username for connection|
 || LDAPPassword |  | Valid password for connection|
 | EmailService ||| Setup for email |
-|| fromMailAddress | emailadd@gmail.com | Email address of |
+|| fromMailAddress | emailadd@gmail.com | Email address of sender |
 || smtpServer | smtp.office365.com | SMTP Server name |
-|| smtpPortNumber | 587 | port number of the server |
-|| username |  | username to be used for server connection|
-|| password | password | password of the specified username|
-|| enableSSL | true | to enable SSL |
+|| smtpPortNumber | 587 | Port number of the server |
+|| username | username123 | Username to be used for server connection|
+|| password | password123 | Password of the specified username|
+|| enableSSL | true | To enable SSL |
 || mode | Auto/Off/Dev | Mode for email notification |
 || devEmailAddress | email addresses | Email address of dev for testing|
 | Costpoint ||||
-|| BaseUrl | https://nwg-cp-integrator-development.azurewebsites.net/api | base URL of the endpoint|
-|| Token | G9ash34nsasdfhnf42315sf9n345z98ddfvnkfa8hr | token key to be passed while calling endpoint|
-|| WbsParentDigit | 6 | length of the parent wbs code |
-|| LeftPad | 0 | left padding digit |
+|| BaseUrl | https://nwg-cp-integrator-development.azurewebsites.net/api | Base URL of the endpoint|
+|| Token | G9ash34nsasdfhnf42315sf9n345z98ddfvnkfa8hr | Token key to be passed while calling endpoint|
+|| WbsParentDigit | 6 | Length of the parent wbs code |
+|| LeftPad | 0 | Left padding digit |
 ````
