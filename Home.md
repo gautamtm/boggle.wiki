@@ -1,8 +1,8 @@
 # AppSetting Property
 
-### App setting property detail
-```
 
+```
+App setting with property detail
 ``````
 | Property      |  Value |	Remarks |
 |---------|-------------|--------------|
@@ -30,7 +30,7 @@
 | thumbnail | "width": "50", "height": "50" | Size of thumbnail| For the image size of thumbnail |
 ````
 
- ### App setting with section
+App setting with section
 
 ``````
 | Section | Property | Value | Remarks |
