@@ -2,7 +2,7 @@
 
 ### Registration of new react component in CMS
 
-> New component needs to register in Index.tsx under Script folder
+> New component needs to register in Index.tsx under Scripts folder
 
 ### Webpack configuration in webpack.config.js
 
