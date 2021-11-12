@@ -4,7 +4,7 @@
 
 > New component needs to register in Index.tsx under Script folder
 
-### Webpack configuration
+### Webpack configuration in webpack.config.js
 
 
 | Section               | Property | Value | Remarks |
