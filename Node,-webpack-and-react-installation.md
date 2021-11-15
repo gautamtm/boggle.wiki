@@ -17,3 +17,16 @@ If you are unable to use a Node version manager, you can use a Node installer to
 [Node.js installer](https://nodejs.org/en/download/)
 
 [NodeSource installer](https://github.com/nodesource/distributions)
+
+# Webpack 
+Webpack is a module bundler. Its main purpose is to bundle JavaScript files for usage in a browser, yet it is also capable of transforming, bundling, or packaging just about any resource or asset.
+
+### Install with npm
+npm install --save-dev webpack
+
+#### Global Installation, use following command
+npm install --global webpack
+
+If you're using webpack v4 or later and want to call webpack from the command line, you'll also need to install the CLI.
+
+npm install --save-dev webpack-cli
