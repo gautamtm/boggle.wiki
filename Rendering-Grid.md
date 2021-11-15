@@ -24,7 +24,7 @@ addRecord={groupAddButton}
 advancedSearchEntity={["Group"]} 
 
 gridWidth={document.getElementById("groupGrid").clientWidth} 
-````
+
 parent="groupGrid" />, document.getElementById("groupGrid"));
 
 ### Grid Row Menu Configuration
