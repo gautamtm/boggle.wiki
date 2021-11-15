@@ -1,17 +1,30 @@
 ### Rendering KendoGrid with attribute
-ReactDOM.render(<KendoGrid 
+ReactDOM.render ( <KendoGrid 
+
 printTitle=”Group List” - This is used as title of PDF
+
 printBy=”User name” - This is used as printed by in PDF
+
 showSearchBox={true}  - This is evaluated to show/hide search text box in grid.
+
 dataURL="/IAM/Group/GroupList" – Data will be fetched from this URL. Pagination will be applied internally by GridDataLoad component.
+
 fieldUrl="/GridFields/Group" – This is used to get all fields from database and render grid according to settings on each field.
+
 exportFieldUrl="/Export/Group" – This is used to get all fields for PDF or Excel export.
+
 identityField="groupGuid" – This will be uniqueid field for each row. Which will be the parameter for details/edit/delete screens.
+
 rowMenus={groupRowMenu} – This will renders the menu for each row.
+
 gridMenu={groupGridMenu} 
+
 addRecord={groupAddButton} 
+
 advancedSearchEntity={["Group"]} 
+
 gridWidth={document.getElementById("groupGrid").clientWidth} 
+````
 parent="groupGrid" />, document.getElementById("groupGrid"));
 
 ### Grid Row Menu Configuration
