@@ -1,4 +1,4 @@
-### Rendering KendoGrid with attribute
+### Rendering KendoGrid with attribute and their purpose in react component
 ReactDOM.render ( <KendoGrid 
 
 printTitle=”Group List” - This is used as title of PDF
@@ -171,3 +171,5 @@ b.renderDialog(): renders other dialogs for add/edit/delete confirmation etc.
 renderSearch and advanced Search()
 > Export PDF – downloadPDF() – Line 1311
 > Export Excel – downloadExcel() – Line 1477
+
+
