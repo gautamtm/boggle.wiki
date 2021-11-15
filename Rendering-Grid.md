@@ -154,21 +154,28 @@ var switchButton = {
     }
 
 ### Grid Component Execution Flow:
-Constructor
+> Constructor – Line 141
+
 > ComponentWillMount: Used to prevent calling APIs more than once. This was article on this
 Due to the fact that JavaScript events are async, when you make an API call, the browser continues to do other work while the call is still in motion. With React, while a component is rendering it doesn’t wait for componentWillMount() to finish, so the component continues to render. – Line 543
+
 > componentDidMount : Line 547
 Following actions are doing under this event
-a.Resize the grid in respect to its parent
-b.Evaluate and Prepare Add-Record button. Buttons are multi-dimensional. It mean, multiple buttons can have multiple child buttons.
-c.Evaluate and prepare Grid Menu
-d.Evaluate and prepare Row Menu and evaluate authorization to the button.
-e.Load and Evaluates all fields for Grid, default visibility vs Available Fields and search fields.
-f.Initiate GridDataLoader to load Griddata.
-> 4.Render – Line 2119
-a.renderFields(): this is the important function to evaluate and render fields according to type, format and functionality like navigation link, or dialog for add edit etc
-b.renderDialog(): renders other dialogs for add/edit/delete confirmation etc.
-renderSearch and advanced Search()
+
+* Resize the grid in respect to its parent
+* Evaluate and Prepare Add-Record button. Buttons are multi-dimensional. It mean, multiple buttons can have multiple child buttons.
+* Evaluate and prepare Grid Menu
+* Evaluate and prepare Row Menu and evaluate authorization to the button.
+* Load and Evaluates all fields for Grid, default visibility vs Available Fields and search fields.
+* Initiate GridDataLoader to load Griddata.
+
+> Render – Line 2119
+
+ * renderFields(): this is the important function to evaluate and render fields according to type, format and functionality like navigation link, or dialog for add edit etc
+
+* renderDialog(): renders other dialogs for add/edit/delete confirmation etc.
+* renderSearch and advanced Search()
+
 > Export PDF – downloadPDF() – Line 1311
 > Export Excel – downloadExcel() – Line 1477
 
