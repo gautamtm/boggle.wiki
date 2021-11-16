@@ -1,5 +1,13 @@
-### Code sample to load grid
+### Code sample to load grid in contract index page
 ```
+<div class="row">
+    <div class="col">
+        <div id="ContractGrid1" class="table-grid table-grid-r">
+        </div>
+    </div>
+</div>
+
+//js script section
 @section Scripts {
     <script type="text/javascript">
         (function () {
