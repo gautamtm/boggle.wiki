@@ -3,9 +3,9 @@
 ```
 ReactDOM.render(<KendoGrid
 
-printTitle=”Group List” - This is used as title of PDF
+printTitle="Group List" - This is used as title of PDF
 
-printBy=”User name” - This is used as printed by in PDF
+printBy="User name" - This is used as printed by in PDF
 
 showSearchBox={true}  - This is evaluated to show/hide search text box in grid.
 
