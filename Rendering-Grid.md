@@ -1,5 +1,7 @@
 ### Rendering KendoGrid with attribute and their purpose in react component
-ReactDOM.render ( <KendoGrid 
+
+```
+ReactDOM.render(<KendoGrid
 
 printTitle=”Group List” - This is used as title of PDF
 
@@ -26,6 +28,7 @@ advancedSearchEntity={["Group"]}
 gridWidth={document.getElementById("groupGrid").clientWidth} 
 
 parent="groupGrid" />, document.getElementById("groupGrid"));
+``` 
 
 ### Grid Row Menu Configuration
 let groupRowMenu = [
