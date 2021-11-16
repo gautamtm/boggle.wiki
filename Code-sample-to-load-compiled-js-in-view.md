@@ -1,4 +1,6 @@
 ### Code sample to load grid in contract index page
+
+View File: ../Views/Contract/Index.cshtml
 ```
 <div class="row">
     <div class="col">
