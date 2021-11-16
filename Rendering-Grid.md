@@ -84,6 +84,7 @@ let groupRowMenu = [
 
 
 ### Grid Menu Configuration
+```
 let groupGridMenu = [
 
         { text: 'Export to PDF', resource: 'Admin', resourceAction: 'List', icon: 'pdf', action: (data: any, grid: any) => { grid.exportToPDF() } },
@@ -119,8 +120,10 @@ let groupGridMenu = [
             }
         }
     ];
+```
 
 ### Grid Other Buttons configuration
+```
 let groupAddButton = {
         resource: 'Admin',
         resourceAction: 'List',
@@ -140,8 +143,9 @@ let groupAddButton = {
 
         }
     }
-
+```
 ### Grid Switch Button Configuration:
+```
 var switchButton = {
         onLabel: "Hide Task Orders",
         offLabel: "Show Task Orders",
@@ -155,6 +159,7 @@ var switchButton = {
             }
         }
     }
+```
 
 ### Grid Component Execution Flow:
 > Constructor – Line 141
