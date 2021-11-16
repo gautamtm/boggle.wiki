@@ -12,7 +12,7 @@ The only method you must define in a React.Component subclass is called render()
 Note: In CMS project, we have defined components as class.
 
 ### Where to place react component in CMS
-All react components are placed under the Scripts folder in Northwind.Web project for CMS. Under the Scripts folder, you will find the following folder structure
+All react components are placed under the Scripts folder in Northwind.Web project for CMS. Under the Scripts folder, you will find the following folder structure. The path is ..\Northwind.Web\Scripts\
 - Common
    > Under this folder generic react components are placed.
 - Component
