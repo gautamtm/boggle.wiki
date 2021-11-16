@@ -9,12 +9,14 @@ class Welcome extends React.Component {
 ```
 The only method you must define in a React.Component subclass is called render(). All the other methods described on this page are optional.
 
+Note: In CMS project, we have defined components as class.
+
 ### Where to place react component in CMS
-All react components are placed under the Scripts folder in Northwind.Web project for CMS. Under Scripts folder you will find following folder structure
+All react components are placed under the Scripts folder in Northwind.Web project for CMS. Under the Scripts folder, you will find the following folder structure
 - Common
    > Under this folder generic react components are placed.
 - Component
-   > Under this folder react components are placed with folder structure.
+   > Under this folder react components based on the page are placed with folder structure.
 
 ### Registration of react component in CMS
 
